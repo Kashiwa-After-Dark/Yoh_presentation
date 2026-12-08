@@ -1,0 +1,30 @@
+% 共同執筆用プレビュー。UTF8 フォルダを作業ディレクトリとして組版する。
+% platex -kanji=utf8 -halt-on-error -output-directory=../preview ../preview/main.tex  （参照番号を更新するため2回実行）
+% dvipdfmx -o ../preview/preview.pdf ../preview/main.dvi
+\documentclass[submit,techrep,noauthor]{ipsj}
+
+\begin{document}
+\setcounter{year}{2026}
+\title{都市空間における感情・行動の可視化手法の検討\\―柏駅周辺を対象―}
+\maketitle
+
+% ここに相対パスで各章・節の .tex を追加する（作業ディレクトリは UTF8）。
+% 第1章　背景
+% \input{../sections/chapter-01.tex}
+
+% 第2章 -1(指標設計)
+% \input{../sections/担当ファイル名.tex}
+
+% 第2章 -2(データ収集と整形)
+% \input{../sections/担当ファイル名.tex}
+
+% 第3章 可視化/結果
+% \input{../sections/担当ファイル名.tex}
+
+% 第4章 考察
+% \input{../sections/担当ファイル名.tex}
+
+% 第5章 結論
+% \input{../sections/担当ファイル名.tex}
+
+\end{document}
