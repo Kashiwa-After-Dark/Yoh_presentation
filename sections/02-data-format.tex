@@ -1,0 +1,30 @@
+\subsection{データ形式}
+\label{sec:data-format}
+
+観察者が巡回中に記録した一つの場面を1件とする。
+観察アプリで記録した項目を\tabref{tab:observation-fields}に示す。
+人物属性・場所・行動・観察者が感じたことは定型文に沿って自由に記述した。
+
+\begin{table}[tb]
+\caption{観察アプリの記録項目}
+\ecaption{Fields recorded in the observation app.}
+\label{tab:observation-fields}
+\centering
+\smallskip
+\begin{tabular}{@{}lp{.66\columnwidth}@{}}
+\hline\hline
+入力方法 & 記録項目 \\
+\hline
+自動取得 & 時刻・観察者の座標 \\
+選択 & 記録の種類（人・物） \\
+選択（人） & 年齢層・グループ構成・人数・動き・移動方向 \\
+定型文 & 人物属性・対象がいる場所・対象の行動・観察者が感じたこと \\
+自由記述 & メモ（場面の補足） \\
+\hline
+\end{tabular}
+\end{table}
+
+座標は記録時の観察者の位置を示す。観察対象がいた場所は定型文の記述をもとに判断する。
+年齢層やグループ構成などの選択値は記録全体に付くため、複数人の記録では個人ごとに割り当てられない場合がある。
+自由記述では選択肢にない行動や場面の詳細を残せる。
+一方で「雑談」と「立ち話」のように同じ行動が異なる語で記されるため、集計には表記の整理が必要となる。
