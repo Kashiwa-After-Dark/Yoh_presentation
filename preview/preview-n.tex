@@ -1,0 +1,21 @@
+% N の担当プレビュー。UTF8 フォルダを作業ディレクトリとして組版する。
+% platex -kanji=utf8 -halt-on-error -output-directory=../preview ../preview/preview-n.tex  （参照番号を更新するため2回実行）
+% dvipdfmx -o ../preview/preview-n.pdf ../preview/preview-n.dvi
+\documentclass[submit,techrep,noauthor]{ipsj}
+
+\begin{document}
+\setcounter{year}{2026}
+\title{都市空間における感情・行動の可視化手法の検討\\―柏駅周辺を対象―}
+\maketitle
+
+% 第2章の担当部分を確認するため、章・節番号の開始位置を調整する。
+\setcounter{section}{1}
+\section{研究方法}
+\setcounter{subsection}{1}
+% データ収集の原稿ができたら、現在の参照を担当原稿に合わせて変更する。
+\input{../sections/02-data-cleaning.tex}
+
+% 第3章　可視化・結果
+% \input{../sections/chapter-03.tex}
+
+\end{document}
