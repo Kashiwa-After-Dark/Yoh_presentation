@@ -1,0 +1,17 @@
+% K の担当プレビュー。UTF8 フォルダを作業ディレクトリとして組版する。
+% platex -kanji=utf8 -halt-on-error -output-directory=../preview ../preview/preview-k.tex  （参照番号を更新するため2回実行）
+% dvipdfmx -o ../preview/preview-k.pdf ../preview/preview-k.dvi
+\documentclass[submit,techrep,noauthor]{ipsj}
+
+\begin{document}
+\setcounter{year}{2026}
+\title{都市空間における感情・行動の可視化手法の検討\\―柏駅周辺を対象―}
+\maketitle
+
+% 第1章　背景（ファイル名が決まったらパスを指定し、行頭の % を外す）
+% \input{../sections/chapter-01.tex}
+
+% 第2章　指標設計（ファイル名が決まったらパスを指定する）
+% \input{../sections/02-indicators.tex}
+
+\end{document}
